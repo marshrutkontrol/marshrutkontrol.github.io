@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="uk"><head><meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-GeNiJEct9/EkHLvbjmwp59rXBZq5PDkE44/ZxefWunk=' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src https://*.google-analytics.com https://www.googletagmanager.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-tcIh2xxZLG6JjvwssHRtg/23uBb3xmuxE0ii+Pyp2w8=' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src https://*.google-analytics.com https://www.googletagmanager.com">
 <title>Статистика відвідувань МаршрутКонтролю</title>
 <script>(()=>{'use strict';
 if(window.parent===window)return;
 const q=new URLSearchParams(location.hash.slice(1));
-const pages={landing:['','Чистий заробіток у таксі та доставці | МаршрутКонтроль']};
+const pages={landing:['','Чистий заробіток у таксі та доставці | МаршрутКонтроль'],landingRu:['ru/','Чистый заработок в такси и доставке | МаршрутКонтроль']};
 const key=q.get('page');
 if(!Object.hasOwn(pages,key))return;
 const [path,title]=pages[key];
